@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Loja DEISI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Loja</h1>
+    <nav>
+        <ul>
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="#cesto">Cesto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+   <main>
+    <div class="filtros">
+    <label for="filtro-categoria">Filtrar por categoria:</label>
+    <select id="filtro-categoria">
+        <option value="todas">Todas as categorias</option>
+    </select>
+
+    <label for="ordenar-preco">Ordenar por preço:</label>
+    <select id="ordenar-preco">
+        <option value="padrao">Ordenação padrão</option>
+        <option value="crescente">Preço: Crescente (Menor para Maior)</option>
+        <option value="decrescente">Preço: Decrescente (Maior para Menor)</option>
+    </select>
+
+    <label for="pesquisa-nome">Pesquisar:</label>
+    <input type="text" id="pesquisa-nome" placeholder="Nome do produto...">
+    <button id="btn-pesquisar" type="button">Pesquisar</button>
+</div>
+
+
+    <section id="produtos">
+    </section>
+
+    <section id="cesto">
+    </section>
+
+    <section id="checkout">
+        <h2>Finalizar Compra</h2>
+        
+        <label>
+            <input type="checkbox" id="estudante-deisi">
+            És estudante do DEISI?
+        </label>
+
+        <div>
+            <label for="cupao-desconto">Cupão de desconto:</label>
+            <input type="text" id="cupao-desconto" placeholder="Insere o cupão...">
+        </div>
+
+        <button id="btn-comprar" type="button">Comprar</button>
+
+        <div id="resposta-compra"></div>
+    </section>
+</main>
+
+</main>
+
+</main>
+
+<footer></footer>
+<script src="script.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
