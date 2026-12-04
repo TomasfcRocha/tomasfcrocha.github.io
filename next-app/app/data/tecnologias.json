@@ -1,0 +1,86 @@
+[
+  {
+    "title": "HTML",
+    "image": "/tecnologias/html.svg",
+    "description": "Linguagem de marcação usada para estruturar o conteúdo e a semântica das páginas web.",
+    "rating": 4
+  },
+  {
+    "title": "CSS",
+    "image": "/tecnologias/css.svg",
+    "description": "Folhas de estilo responsáveis pelo layout, cores, tipografia e apresentação visual.",
+    "rating": 4
+  },
+  {
+    "title": "Tailwind CSS",
+    "image": "/tecnologias/tailwindcss.svg",
+    "description": "Framework CSS utilitário para estilização rápida e consistente diretamente nas classes.",
+    "rating": 5
+  },
+  {
+    "title": "JavaScript",
+    "image": "/tecnologias/javascript.svg",
+    "description": "Linguagem essencial para interatividade, manipulação do DOM e lógica no navegador.",
+    "rating": 5
+  },
+  {
+    "title": "TypeScript",
+    "image": "/tecnologias/typescript.svg",
+    "description": "Superset de JavaScript com tipagem estática que melhora segurança e manutenção em projetos maiores.",
+    "rating": 5
+  },
+  {
+    "title": "JSON",
+    "image": "/tecnologias/json.svg",
+    "description": "Formato leve de troca de dados estruturados, muito usado em APIs e configurações.",
+    "rating": 4
+  },
+  {
+    "title": "API RESTful",
+    "image": "/tecnologias/api-rest.svg",
+    "description": "Estilo arquitetónico para comunicação via HTTP usando métodos como GET, POST, PUT e DELETE.",
+    "rating": 4
+  },
+  {
+    "title": "Swagger",
+    "image": "/tecnologias/swagger.svg",
+    "description": "Conjunto de ferramentas para documentar, visualizar e testar endpoints de APIs REST.",
+    "rating": 4
+  },
+  {
+    "title": "GitHub",
+    "image": "/tecnologias/github.svg",
+    "description": "Plataforma de alojamento de repositórios Git, controlo de versões e colaboração em equipa.",
+    "rating": 5
+  },
+  {
+    "title": "Codespaces",
+    "image": "/tecnologias/codespaces.svg",
+    "description": "Ambientes de desenvolvimento na nuvem prontos a usar diretamente no navegador ou VS Code.",
+    "rating": 4
+  },
+  {
+    "title": "GitHub Pages",
+    "image": "/tecnologias/github-pages.svg",
+    "description": "Serviço gratuito para publicar sites estáticos diretamente a partir de um repositório GitHub.",
+    "rating": 4
+  },
+  {
+    "title": "React.js",
+    "image": "/tecnologias/react.svg",
+    "description": "Biblioteca para construir interfaces reativas baseadas em componentes e estado.",
+    "rating": 5
+  },
+  {
+    "title": "Next.js",
+    "image": "/tecnologias/nextjs.svg",
+    "description": "Framework React full-stack com roteamento baseado em pastas, SSR/SSG e otimizações nativas.",
+    "rating": 5
+  },
+  {
+    "title": "Vercel",
+    "image": "/tecnologias/vercel.svg",
+    "description": "Plataforma de deploy e hosting otimizada para aplicações Next.js e projetos frontend.",
+    "rating": 5
+  }
+]
