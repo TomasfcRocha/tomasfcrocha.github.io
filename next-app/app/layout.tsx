@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Link from "next/link";
 import ContadorPersonalizado from "./components/ContadorPersonalizado";
+import Year from "./components/Year";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -43,7 +44,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </main>
 
         <footer className="flex flex-col items-center gap-2">
-          <p>{data.getFullYear()} DIW</p>
+          <p><Year /> DIW</p>
           <h3>Contadores de Likes</h3>
           <div className="flex gap-3">
             <ContadorPersonalizado title="React" />
