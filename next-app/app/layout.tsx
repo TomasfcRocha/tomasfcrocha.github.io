@@ -39,7 +39,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </nav>
         </header>
 
-        <main className="bg-blue-200 p-5 rounded-2xl max-w-2xl min-h-[70vh] w-full">
+        <main className="bg-slate-800 p-5 rounded-2xl max-w-2xl min-h-[70vh] w-full text-white">
           {children}
         </main>
 
