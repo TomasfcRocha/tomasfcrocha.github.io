@@ -22,12 +22,18 @@ export default function InputPage() {
       />
       <p>{texto}</p>
 
-      <select value={tecnologia} onChange={(e) => setTecnologia(e.target.value)}>
-        <option value="">Selecione...</option>
-        {tecnologias.map((t) => (
-          <option key={t} value={t}>{t}</option>
-        ))}
-      </select>
+     <select
+  value={tecnologia}
+  onChange={(e) => setTecnologia(e.target.value)}
+  style={{ background: '#fff', color: '#000', padding: '0.3rem' }}
+>
+  <option value="">Selecione...</option>
+  {tecnologias.map((t) => (
+    <option key={t} value={t} style={{ background: '#fff', color: '#000' }}>
+      {t}
+    </option>
+  ))}
+</select>   
       {tecnologia && <p>Tecnologia: {tecnologia}</p>}
     </div>
   )
