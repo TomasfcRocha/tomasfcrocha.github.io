@@ -16,7 +16,7 @@ export default function Page() {
     <>
       <h2>Características do React e Next.js</h2>
       <ul>
-        {caracteristicas.map((caracteristica, i) => (
+        {caracteristicas.map((caracteristica, i) => { return (
           <li
             key={i}
             onClick={() => alert(`Selecionaste: ${caracteristica}`)}
@@ -24,7 +24,7 @@ export default function Page() {
           >
             {caracteristica}
           </li>
-        ))}
+        )})}
       </ul>
     </>
   );
